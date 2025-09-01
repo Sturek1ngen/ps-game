@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodiska Systemet Träningsspel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div id="startMenu">
+        <h1>Träna på det Periodiska Systemet</h1>
+        <label><input type="checkbox" id="darkModeToggle"> Mörkt läge</label>
+        <h2>Välj Gamemode</h2>
+        <select id="modeSelect">
+            <option value="inOrder">I ordning</option>
+            <option value="random">Slumpat</option>
+        </select>
+        <h2>Välj Träningsområde</h2>
+        <select id="trainSelect">
+            <option value="number">Atomnummer</option>
+            <option value="name">Namn</option>
+            <option value="symbol">Tecken</option>
+            <option value="all">Alla</option>
+        </select>
+        <button id="startButton">Starta</button>
+    </div>
+
+    <div id="game" style="display:none">
+        <div id="periodicTable"></div>
+        <div class="inputContainer">
+            <input type="text" id="answerInput" placeholder="Skriv ditt svar">
+            <button id="submitAnswer">Gissa</button>
+        </div>
+        <p id="score">0 / 118</p>
+        <p id="feedback"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
